@@ -91,8 +91,15 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
-The system contains places and queues within those places. The API gives users queueing information such as times, amount of people, capacity of places. The API can push user given information to storage and update information based on the new information.
-The places have an id, name, capacity information and the amount of people currently there. Queues have an id, queue-type, amount of people and the place it’s connected to. The information can be displayed to many people at the same time.
+The system contains places and queues within those places. The API gives users queueing information such as times, amount of people, capacity of places. The API can push user given information to storage and update estimates based on the new info. This will mostly be the amount of people as well as other changes to places and queues. 
+
+Information that is of interest to users are place names, their capacity and amount of people currently there, and the amount of people currently in queue. if there is more than one queue they are numbered and they can be given a type. The information can be displayed to many people at the same time.
+
+The places have an id, name, capacity information and the amount of people currently there. Queues have an id, queue-type, amount of people and the place it’s connected to. 
+The amount of people in queue together with simple models and calculations based on queueing theory will be used to estimate waiting times.
+
+There will be additional information in the system about users for registration and authentication purposes. This does not need to be used but to make the system more widely usable the components needed to make the implementation will be included.
+
 
 
 ---
