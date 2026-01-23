@@ -156,6 +156,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+We did not use AI.
+
 ---
 
 
