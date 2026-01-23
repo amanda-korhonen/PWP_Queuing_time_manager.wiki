@@ -91,6 +91,10 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+The system contains places and queues within those places. The API gives users queueing information such as times, amount of people, capacity of places. The API can push user given information to storage and update information based on the new information.
+The places have an id, name, capacity information and the amount of people currently there. Queues have an id, queue-type, amount of people and the place it’s connected to. The information can be displayed to many people at the same time.
+
+
 ---
 
 ## API consumers
