@@ -171,5 +171,11 @@ We did not use AI.
 |Planning & research |Amanda, Eira, Leon, Teemu|1,5h| 
 |Setting up Git & Wiki|Teemu, Amanda|2h| 
 |Project architecture|Eira, Leon|2h| 
+|Overview|Amanda|2h| 
+|Main concepts and relations (text)|Leon|1.5h| 
+|Main concepts and relations (diagram)|Leon & Teemu|0.5| 
+|API consumers|Teemu|1.5h| 
+|Related Work|Eira|2h| 
+|||| 
 |||| 
 |||| 
