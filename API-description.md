@@ -104,7 +104,7 @@ The amount of people in queue together with simple models and calculations based
 
 There will be additional information in the system about users for registration and authentication purposes. This does not need to be used but to make the system more widely usable the components needed to make the implementation will be included.
 
-![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/pwp_diagram_v2.png)
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/pwp_diagram_v3.png)
 
 ---
 
