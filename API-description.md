@@ -189,6 +189,6 @@ We did not use AI.
 |Main concepts and relations (diagram)|Leon & Teemu|0.5| 
 |API consumers|Teemu|1.5h| 
 |Related Work|Eira|3.5h| 
-|||| 
+|Overview |Amanda|0.5h| 
 |||| 
 |||| 
