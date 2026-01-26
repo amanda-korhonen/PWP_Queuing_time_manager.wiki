@@ -65,6 +65,7 @@ A really short version of an overview for the RESTful Web API could be:
 The queuing manager Web API offers different functionalities to different users/clients. For registered establishment clients e.g. restaurants or night clubs The API offers updating the data meaning the establishment can input current people-counts in queues and current fullness data of the establishment. Registered user clients can also create new queues or places or delete those. The API offers to all users information like current predicted queueing times and fullness data for certain places. The predicted queuing times are based on a simple queuing theory based model / own implementation. The API could excist as a part of establishment website / reservation system to display the data for potential customers or anyone who is interested on the data. 
 
 The establishments are called Places in the database the Places can have multiple Queues such as VIP, normal, and by default the queue is set to null. The Place data includes the ID and name of the establishment, overall capacity of the place and number of people currently inside the establishment. Registered users have their ID, hasesd password and The API sums the data together to 
+
 ---
 
 
