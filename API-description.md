@@ -124,10 +124,11 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: *Write your text here*
 
-An establishment can update the current visitor count, so that the amount of people inside is more or less accurate. Amount of people in the queue can also be posted by the establishment.
+An establishment can update the current visitor count, so that the amount of people inside is more or less accurate. Amount of people in the queue can also be posted by the establishment. The collected data can be used by establishments to better the customer experience, for example hiring more staff for the most busy times etc.
+
 A customer can fetch the data and see, which bars are full and which are almost empty and what’s the situation with the queue.
 
-The collected data can be used to better the customer experience, for example hiring more staff for the most busy times etc. One other example is also financial analytics, where the data can highlight, which bars are thriving and which are not. Travel agencies could use the data from the API to find the most popular bars in the area.
+One other viable example is also financial analytics, where the data can highlight, which places are thriving and which are not. Travel agencies could use the data from the API to find the most popular establishments in the area.
 
 
 ## Related work
