@@ -130,6 +130,8 @@ A customer can fetch the data and see, which bars are full and which are almost 
 
 One other viable example is also financial analytics, where the data can highlight, which places are thriving and which are not. Travel agencies could use the data from the API to find the most popular establishments in the area.
 
+An example of a client could be a simple sensor system, where sensors could keep track of arriving/leaving people and send the data to the API.
+
 
 ## Related work
 <details>
