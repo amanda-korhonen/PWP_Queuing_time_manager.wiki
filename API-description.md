@@ -150,7 +150,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 To deepen our understanding of API’s, we were instructed to find at least one API that resembles the functionality of our project. We began by searching for research papers and studies using Google Scholar as our search engine. The most successful search words were ”API queuing” and ”API parking hall”. 
 
-When searching with the search word ”API parking hall”, we found an interesting master’s thesis, ”PARK HERE – A Web Based Application for Finding Available Parking Spaces in Tampere” by Omokaro Richardson Bob. The application’s main idea is to provide information of available parking slots in the Tampere region in real time. With this being said, one example of a client is a car owner who is trying to find a parking lot. In practise, the user inputs a desired destination in the PARK HERE web interface first. After the user’s request has been sent, the information about available parking spaces near the destination will be acquired utilizing the Finnpark API (nowadays called Fintraffic API) on the server side. And finally, the results will be sent from the server to the client and displayed to the user via the web interface.
+When searching with the search word ”API parking hall”, we found an interesting master’s thesis, ”PARK HERE – A Web Based Application for Finding Available Parking Spaces in Tampere” by Omokaro Richardson Bob. The application’s main idea is to provide information of available parking slots in the Tampere region in real time. With this being said, one example of a customer is a car owner who is trying to find a parking lot. In practise, the user inputs a desired destination in the PARK HERE web interface first. After the user’s request has been sent, the information about available parking spaces near the destination will be acquired utilizing the Finnpark API (nowadays called Fintraffic API) on the server side. And finally, the results will be sent from the server to the client and displayed to the user via the web interface.
 
 Omokaro’s application used two API’s in total, and one of them was the Fintraffic API mentioned earlier. The Fintraffic API is used by Fintraffic, public transport operators, parking operators, roadside displays, and other third-party applications. The API type seems to be CRUD REST, as it divides resources into collection and item URLs. Based on the documentation, there are five collections in total (Contact V1, Facility V1, Region V1, Operator V1, and Hub V1), and some general features, such as usage tracking or authentication.  The documentation also explains the API’s actions, such as reading, creating and updating by using HTTP verbs GET, POST and PUT, similar to the CRUD REST principles. And if we take a look at the Swagger documentation, we can see there are no links in the responses, which indicates that the Fintraffic API can not be classified as a pure REST type. 
 
@@ -186,9 +186,9 @@ We did not use AI.
 |Project architecture|Eira, Leon|2h| 
 |Overview|Amanda|2h| 
 |Main concepts and relations (text)|Leon|1.5h| 
-|Main concepts and relations (diagram)|Leon & Teemu|0.5| 
+|Main concepts and relations (diagram)|Leon & Teemu|0.5h| 
 |API consumers|Teemu|1.5h| 
 |Related Work|Eira|3.5h| 
 |Overview |Amanda|0.5h| 
-|||| 
+|Related Work polishing after meeting|Eira|0.2h| 
 |||| 
