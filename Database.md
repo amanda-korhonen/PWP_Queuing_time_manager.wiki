@@ -77,7 +77,28 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+Place
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|positive or negative whole number|an id number to identify a place|-|primary key| 
+|name|string|20 chars|name of a place|not nullable|-| 
+|capacity|integer|positive or negative whole number|the number of customers that can be at the place at the same time|not nullable|-| 
+|peopleCount|integer|positive or negative whole number|the number of people in the place|not nullable|-|
+
+
+Queue
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+||||||| 
+||||||| 
+||||||| 
+
+
+User
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
