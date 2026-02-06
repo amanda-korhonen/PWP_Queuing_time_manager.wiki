@@ -193,7 +193,6 @@ We did not use AI.
 |API consumers|Teemu|1.5h| 
 |Related Work|Eira|3.5h| 
 |Overview |Amanda|0.5h| 
-|Related Work polishing after meeting|Eira|0.2h| 
-|Overview|Amanda|0.3h| 
+|Polishing DL1 wiki after meeting|Eira, Leon, Amanda, Teemu|0.5h|
 |||| 
 |||| 
