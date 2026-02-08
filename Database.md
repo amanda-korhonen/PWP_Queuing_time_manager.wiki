@@ -157,7 +157,7 @@ User table represents the information of the user that manages a certain place. 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Descriped the database tables|Amanda|0.25h| 
-|||| 
+|Discussed division of labor|Amanda, Eira, Leon, Teemu|0.5h| 
 |||| 
 |||| 
 |||| 
