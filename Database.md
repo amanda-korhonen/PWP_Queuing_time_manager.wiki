@@ -77,7 +77,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-Place
+**Place** table represents all the information that the establishment e.g. restaurant has. It contains name of the establishment, capacity and a count of how many people are currently inside the establishment. The place table connects to Queue and User tables by connecting the establishment id to a certain queue(s) and a user in question. Place to queue have one-to-many relationship while place to user have one-to-one relationship.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -88,7 +88,7 @@ Place
 |peopleCount|integer|positive or negative whole number|the number of people in the place|not nullable|-|
 
 
-Queue
+Queue table represents the attributes that the queue has, like the type of the queue for example "with ticket" or "vip". It also has the amount of people in the queue at the time. The queue table connect to a certain place with the place.id Foreing Key.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -98,7 +98,7 @@ Queue
 ||||||| 
 
 
-User
+User table represents the information of the user that manages a certain place. It has the user id, their hashed password and the relationship to the certain place. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -156,7 +156,7 @@ User
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Descriped the database tables|Amanda|0.25h| 
 |||| 
 |||| 
 |||| 
