@@ -161,6 +161,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:----------:|:----------------:|
 |Descriped the database tables|Amanda|0.25h| 
 |Discussed division of labor|Amanda, Eira, Leon, Teemu|0.5h| 
-|||| 
-|||| 
-|||| 
+|Graph|Teemu|2h| 
+|Wiki: writing database model in Table|Eira|2h|
+|Coding, testing and writing README|Leon & Amanda|2h| 
