@@ -150,6 +150,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 # Use of AI
+Used ChatGPT to help with adding things to database, because it wasn't working.
+prompt:
+"how do i add things to the database such as more queues to place 1 after creation is done? i know i have to open python3 and do this: >>> from database import db, Place, Queue, User >>> from database import app >>> ctx = app.app_context() >>> ctx.push() what then?"
+
 
 ---
 
