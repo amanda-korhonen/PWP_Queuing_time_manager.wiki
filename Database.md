@@ -108,6 +108,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |password|string|60 chars|the user's hashed password|not nullable|-| 
 |place_id|integer|positive or negative whole number|connects the user to a specific place using foreign key|-|ForeignKey("place.id")| 
 
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/db_relation_v1.png)
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
