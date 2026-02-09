@@ -82,30 +82,31 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|positive or negative whole number|an id number to identify a place|-|primary key| 
+|id|integer|positive or negative whole number|an id number to identify a place|-|primary_key=True| 
 |name|string|20 chars|name of a place|not nullable|-| 
 |capacity|integer|positive or negative whole number|the number of customers that can be at the place at the same time|not nullable|-| 
 |peopleCount|integer|positive or negative whole number|the number of people in the place|not nullable|-|
 
 
-Queue table represents the attributes that the queue has, like the type of the queue for example "with ticket" or "vip". It also has the amount of people in the queue at the time. The queue table connect to a certain place with the place.id Foreing Key.
+Queue table represents the attributes that the queue has, like the type of the queue for example "with ticket" or "vip". It also has the number of people in the queue at the time. The queue table connect to a certain place with the place.id Foreing Key.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|positive or negative whole number|an id number to identify a queue|-|primary_key=True| 
+|queue_type|string|20 chars|the type of the queue, for example VIP|null by default, nullable|-| 
+|peopleCount|integer|positive or negative whole number|the number of people in the queue|not nullable|-| 
+|place_id|integer|positive or negative whole number|connects the queue table to a certain place using a foreign key|-|ForeignKey("place.id")| 
 
 
-User table represents the information of the user that manages a certain place. It has the user id, their hashed password and the relationship to the certain place. 
+User table represents the information of the user who manages a specific place. It has the user id, their hashed password and the relationship to the specific place. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|positive or negative whole number|an id number to identify a user who manages a specific place|-|primary_key=True|
+|password|string|60 chars|the user's hashed password|not nullable|-| 
+|place_id|integer|positive or negative whole number|connects the user to a specific place using foreign key|-|ForeignKey("place.id")| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
