@@ -96,7 +96,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |id|integer|positive or negative whole number|an id number to identify a queue|-|primary_key=True| 
 |queue_type|string|20 chars|the type of the queue, for example VIP|null by default, nullable|-| 
 |peopleCount|integer|positive or negative whole number|the number of people in the queue|not nullable|-| 
-|place_id|integer|positive or negative whole number|connects the queue table to a certain place using a foreign key|-|ForeignKey("place.id")| 
+|place_id|integer|positive or negative whole number|connects the queue table to a certain place using a foreign key|not nullable|ForeignKey("place.id", ondelete="CASCADE")| 
 
 
 **User** model represents the information of the user who manages a specific place. It has the user id, their hashed password and the relationship to the specific place. 
@@ -106,7 +106,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|positive or negative whole number|an id number to identify a user who manages a specific place|-|primary_key=True|
 |password|string|60 chars|the user's hashed password|not nullable|-| 
-|place_id|integer|positive or negative whole number|connects the user to a specific place using foreign key|-|ForeignKey("place.id")| 
+|place_id|integer|positive or negative whole number|connects the user to a specific place using foreign key|not nullable|ForeignKey("place.id", ondelete="CASCADE")| 
+
 
 ![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/db_relation_v1.png)
 
@@ -165,3 +166,4 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Wiki: writing database model in Table|Eira|2h|
 |Coding, testing and writing README|Leon & Amanda|2h|
 |Coding and testing|Leon|3h|
+|Coding the database|Eira|1h|
