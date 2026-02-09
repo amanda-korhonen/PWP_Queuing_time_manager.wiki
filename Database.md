@@ -77,7 +77,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-**Place** table represents all the information that the establishment e.g. restaurant has. It contains name of the establishment, capacity and a count of how many people are currently inside the establishment. The place table connects to Queue and User tables by connecting the establishment id to a certain queue(s) and a user in question. Place to queue have one-to-many relationship while place to user have one-to-one relationship.
+**Place** model represents all the information that the establishment e.g. restaurant has. It contains name of the establishment, capacity and a count of how many people are currently inside the establishment. The place model connects to Queue and User models by connecting the establishment id to a certain queue(s) and a user in question. Place to queue have one-to-many relationship while place to user have one-to-one relationship.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -88,7 +88,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |peopleCount|integer|positive or negative whole number|the number of people in the place|not nullable|-|
 
 
-Queue table represents the attributes that the queue has, like the type of the queue for example "with ticket" or "vip". It also has the number of people in the queue at the time. The queue table connect to a certain place with the place.id Foreing Key.
+**Queue** model represents the attributes that the queue has, like the type of the queue for example "with ticket" or "vip". It also has the number of people in the queue at the time. The queue model connect to a certain place with the place.id Foreing Key.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -99,7 +99,7 @@ Queue table represents the attributes that the queue has, like the type of the q
 |place_id|integer|positive or negative whole number|connects the queue table to a certain place using a foreign key|-|ForeignKey("place.id")| 
 
 
-User table represents the information of the user who manages a specific place. It has the user id, their hashed password and the relationship to the specific place. 
+**User** model represents the information of the user who manages a specific place. It has the user id, their hashed password and the relationship to the specific place. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
