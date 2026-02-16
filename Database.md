@@ -85,7 +85,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |id|integer|positive or negative whole number|an id number to identify a place|-|primary_key=True| 
 |name|string|20 chars|name of a place|not nullable|-| 
 |capacity|integer|positive or negative whole number|the number of customers that can be at the place at the same time|not nullable|-| 
-|peopleCount|integer|positive or negative whole number|the number of people in the place|not nullable|-|
+|people_count|integer|positive or negative whole number|the number of people in the place|not nullable|-|
+|place_type|string|120 chars|Type of establishment e.g. Restaurant|not nullable|-|
+|location|string|60 chars|Location of establishment e.g. City 1|not nullable|-|
 
 
 **Queue** model represents the attributes that the queue has, like the type of the queue for example "with ticket" or "vip". It also has the number of people in the queue at the time. The queue model connect to a certain place with the place.id Foreing Key.
@@ -95,7 +97,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|positive or negative whole number|an id number to identify a queue|-|primary_key=True| 
 |queue_type|string|20 chars|the type of the queue, for example VIP|null by default, nullable|-| 
-|peopleCount|integer|positive or negative whole number|the number of people in the queue|not nullable|-| 
+|people_count|integer|positive or negative whole number|the number of people in the queue|not nullable|-| 
 |place_id|integer|positive or negative whole number|connects the queue table to a certain place using a foreign key|not nullable|ForeignKey("place.id", ondelete="CASCADE")| 
 
 
