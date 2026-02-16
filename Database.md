@@ -173,3 +173,4 @@ prompt:
 |Coding, testing and writing README|Leon & Amanda|2h|
 |Coding and testing|Leon|3h|
 |Coding the database|Eira|1h|
+|Fixing things after meeting|Amanda, Eira, Teemu, Leon|1h|
