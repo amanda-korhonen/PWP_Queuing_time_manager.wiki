@@ -246,7 +246,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|API planning and work division|Amanda, Eira, Leon, Teemu|2h| 
 |||| 
 |||| 
 |||| 
