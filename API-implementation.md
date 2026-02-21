@@ -247,7 +247,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |API planning and work division|Amanda, Eira, Leon, Teemu|2h| 
-|||| 
+|Implemented view functions, utils and api|Amanda|3h| 
 |||| 
 |||| 
 
