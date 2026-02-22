@@ -248,6 +248,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |API planning and work division|Amanda, Eira, Leon, Teemu|2h| 
 |Implemented view functions, utils and api|Amanda|3h| 
+|Added functions serialize, deserialize and json_schema for model Queue|Eira|1h|
 |||| 
 |||| 
 
