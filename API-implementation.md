@@ -250,7 +250,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Get started on view functions|Teemu|1h|
 |Implemented view functions, utils and api|Amanda|3h| 
 |Added functions serialize, deserialize and json_schema for model Queue|Eira|1h|
-|||| 
+|Pylint fixes, code layout, documentation, coding|Amanda, Eira, Leon, Teemu|3h| 
 |||| 
 
 
