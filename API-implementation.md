@@ -252,6 +252,6 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Added functions serialize, deserialize and json_schema for model Queue|Eira|1h|
 |Pylint fixes, code layout, documentation, coding|Amanda, Eira, Leon, Teemu|3h|
 |Fixing the API, documentation, implementing resource tests|Teemu|7h|
+|Added pylint setupfile and tested things with it|Amanda|1h|
 ||||
-
-
+||||
