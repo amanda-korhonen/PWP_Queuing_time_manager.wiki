@@ -187,8 +187,7 @@ In `api.py` we use `PlaceConverter`in these resources:
 api.add_resource(PlaceItem, "/places/<place:place>/")
 api.add_resource(QueueCollection, "/places/<place:place>/queues/")
 ```
-We use place name to find certain place and then get either places information or its queues. Initially we had `QueueConverter` that worked via `queue_type` but after testing we found out that if two estasblishments have same queue types like "vip" or "general" that converter finds the first one even though the query has been made for different establishment. 
-
+We use place name to find certain place and then get either places information or its queues. Initially we had `QueueConverter` that worked via `queue_type` but after testing we found out that if two estasblishments have same queue types like "vip" or "general" that converter finds the first one even though the query has been made for different establishment. This is demostrated in the code below:
 ```
 >>> response = client.get("/api/places/Bar1/queues/")
 >>> response.json
@@ -201,8 +200,10 @@ We use place name to find certain place and then get either places information o
 >>> response.json
 {'queue_type': 'General', 'people_count': 0, 'place': 'Club1'}
 ```
-
-
+This is one of the fallbacks of converters since we did the converters in a way that it finds the first one that fits the URL it can have these types of bugs. After finding this bug we changed the queue_type to string like so:
+```
+api.add_resource(QueueItem, "/places/<place:place>/queues/<string:queue_type>/")
+```
 
 ---
 
