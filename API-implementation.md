@@ -182,13 +182,27 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 We define URL converters in `utils.py` file and call the functions in `__init__.py` where the api initalization and Flask app creation happens. 
 
-In `api.py` we use `PlaceConverter` and `QueueConverter`in these resources: 
+In `api.py` we use `PlaceConverter`in these resources: 
 ```
 api.add_resource(PlaceItem, "/places/<place:place>/")
 api.add_resource(QueueCollection, "/places/<place:place>/queues/")
-api.add_resource(QueueItem, "/places/<place:place>/queues/<queue:queue>/")
 ```
-We use place name to find certain place, its queues and then certain queue that is found by its type for example searching Bar 1 queues that are type "vip".
+We use place name to find certain place and then get either places information or its queues. Initially we had `QueueConverter` that worked via `queue_type` but after testing we found out that if two estasblishments have same queue types like "vip" or "general" that converter finds the first one even though the query has been made for different establishment. 
+
+```
+>>> response = client.get("/api/places/Bar1/queues/")
+>>> response.json
+[{'queue_type': 'General', 'people_count': 0, 'place': 'Bar1'}]
+
+>>> response = client.get("/api/places/Club1/queues/")
+>>> response.json
+[{'queue_type': 'General', 'people_count': 200, 'place': 'Club1'}, {'queue_type': 'VIP', 'people_count': 100, 'place': 'Club1'}]
+>>> response = client.get("/api/places/Club1/queues/General/")
+>>> response.json
+{'queue_type': 'General', 'people_count': 0, 'place': 'Club1'}
+```
+
+
 
 ---
 
