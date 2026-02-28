@@ -264,6 +264,29 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+Used Copilot to explain possible bug in our code. Propmt: "do I need to modify the queue converter since this code should be able to have same queue types in different establishment for example bar 1 has normal, vip and bar 2 has normal, with ticket and vip (_attached code from utils.py and api.py and queue.py_)". The AI noticed that there might be a problem when using QueueConverter.  
+Quote from Copilot:
+```
+"This queries only by queue_type. If Bar 1 and Bar 2 both have a queue_type="vip", the converter could return Bar 2’s queue even when the path is /places/bar-1/queues/vip/. 
+Werkzeug converters don’t see sibling path variables (like <place:place>) during to_python, so they can’t apply the needed scope."
+```
+Snippet of our code at the time:
+```
+class QueueConverter(BaseConverter):
+    """Converter for Queue"""
+    def to_python(self, value):
+        db_queue = Queue.query.filter_by(queue_type=value).first()
+        if db_queue is None:
+            raise NotFound
+        return db_queue
+
+    def to_url(self, value):
+        return value.queue_type
+```
+Then I started to test the code and found the bug desgribed in section `URL Converters` then I made modifications to the code according to the excersises to fix get, put and delete that QueueItem had.
+
+
+
 ---
 
 # Resources allocation
