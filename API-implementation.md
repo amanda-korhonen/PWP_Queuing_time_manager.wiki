@@ -180,7 +180,15 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+We define URL converters in `utils.py` file and call the functions in `__init__.py` where the api initalization and Flask app creation happens. 
+
+In `api.py` we use `PlaceConverter` and `QueueConverter`in these resources: 
+```
+api.add_resource(PlaceItem, "/places/<place:place>/")
+api.add_resource(QueueCollection, "/places/<place:place>/queues/")
+api.add_resource(QueueItem, "/places/<place:place>/queues/<queue:queue>/")
+```
+We use place name to find certain place, its queues and then certain queue that is found by its type for example searching Bar 1 queues that are type "vip".
 
 ---
 
