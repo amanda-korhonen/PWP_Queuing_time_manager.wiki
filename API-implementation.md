@@ -283,9 +283,7 @@ class QueueConverter(BaseConverter):
     def to_url(self, value):
         return value.queue_type
 ```
-Then I started to test the code and found the bug desgribed in section `URL Converters` then I made modifications to the code according to the excersises to fix get, put and delete that QueueItem had.
-
-
+Then I started to test the code and found the bug desgribed in section `URL Converters` then I made modifications to the code according to the excersises and the suggestions I got from AI to fix get, put and delete that QueueItem had. Then tested things again and it worked like it supposed to. 
 
 ---
 
@@ -299,5 +297,5 @@ Then I started to test the code and found the bug desgribed in section `URL Conv
 |Pylint fixes, code layout, documentation, coding|Amanda, Eira, Leon, Teemu|3h|
 |Fixing the API, documentation, implementing resource tests|Teemu|7h|
 |Added pylint setupfile and tested things with it|Amanda|1h|
-|Tested & modified how resources work (deleted queueconverter), wrote Wiki|Amanda|3h|
+|Tested & modified how resources work (deleted queueconverter), wrote Wiki|Amanda|4h|
 ||||
