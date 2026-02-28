@@ -220,7 +220,114 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Two JSON schemas are used in our project to validate POST and PUT requests. 
+
+
+The first JSON schema is for the Place resource. In the file database.py, we have made a method that produces a schema for the database model Place. 
+```
+@staticmethod
+    def json_schema():
+        """The sructure of the json data that the server accepts."""
+        schema = {
+            "type": "object",
+            "required": ["name", "capacity", "people_count", "place_type", "location"]
+        }
+        props = schema["properties"] = {}
+        props["name"] = {
+            "description": "The name of the place",
+            "type": "string"
+        }
+        props["capacity"] = {
+            "description": "The maximum capacity of the place",
+            "type": "integer"
+        }
+        props["people_count"] = {
+            "description": "The current number of people in the place",
+            "type": "integer"
+        }
+        props["place_type"] = {
+            "description": "The type of the place, e.g. restaurant",
+            "type": "string"
+        }
+        props["location"] = {
+            "description": "The location of the place",
+            "type": "string"
+        }
+        return schema
+```
+
+The schema has six properties in total, which are the following: name, capacity, people_count, place_type, and location. In addition, we decided to make all the properties required due to the information being valuable. The method is then called in the file place.py. In the class PlaceCollection, the json_schema() method call appears in a POST method. The picture below is a snippet of the beginning of the POST method:
+```
+def post(self):
+        """Post method for PlaceCollection."""
+        if not request.json:
+            raise UnsupportedMediaType
+
+        try:
+            validate(request.json, Place.json_schema())
+        except ValidationError as e:
+            raise BadRequest(description = str(e)) from e
+```
+
+So, by validating the POST method gets the currently called JSON (request.json) and calls the method Place.json_schema() to check if it has the right structure. If not, the POST method raises a ValidationError. In addition, the method json_schema() is also utilized in place.py, in class PlaceItem's PUT method. The idea of the validation is similar to the previously shown POST. The code snippet below shows the beginning of the PUT method:
+```
+def put(self, place):
+        """Put method for place."""
+        if not request.json:
+            raise UnsupportedMediaType
+        try:
+            validate(request.json, Place.json_schema())
+        except ValidationError as e:
+            raise BadRequest(description=str(e)) from e
+
+```
+
+The other JSON schema is for the Queue resource. In the file database.py, we have made a method that produces a schema for the database model Queue.
+```
+@staticmethod
+    def json_schema():
+        """The structure of the json data that the server accepts"""
+        schema = {
+            "type": "object",
+            "required": ["queue_type", "people_count"]
+        }
+        props = schema["properties"] = {}
+        props["queue_type"] = {
+            "description": "The type of the queue, e.g. VIP",
+            "type": "string"
+        }
+        props["people_count"] = {
+            "description": "The number of people in the queue",
+            "type": "integer"
+        }
+        return schema
+```
+The method that produces the schema requires queue_types and people_count, and those are also the properties for the schema. The method is used in the file queue.py to validate if the currently coming JSON has the right structure. The Queue.json_schema() is called in class QueueCollection's POST method. The picture below is a snippet of the beginning of the POST method:
+```
+def post(self, place):
+        """Post method for a queue."""
+        if not request.json:
+            raise UnsupportedMediaType
+
+        try:
+            validate(request.json, Queue.json_schema())
+        except ValidationError as e:
+            raise BadRequest(description=str(e)) from e
+       
+       ...and the rest of the code 
+```
+And also in the class QueueItems PUT method. The code snippet below shows the beginning of the PUT method:
+```
+def put(self, place, queue_type):
+        """Put method for a specific queue"""
+        if not request.json:
+            raise UnsupportedMediaType
+
+        try:
+            validate(request.json, Queue.json_schema())
+        except ValidationError as e:
+            raise BadRequest(description=str(e)) from e
+```
 
 ---
 
@@ -298,4 +405,5 @@ Then I started to test the code and found the bug desgribed in section `URL Conv
 |Fixing the API, documentation, implementing resource tests|Teemu|7h|
 |Added pylint setupfile and tested things with it|Amanda|1h|
 |Tested & modified how resources work (deleted queueconverter), wrote Wiki|Amanda|4h|
+|Wrote wiki, schema validation|Eira|1h|
 ||||
