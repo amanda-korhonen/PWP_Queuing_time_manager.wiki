@@ -187,12 +187,11 @@ In `api.py` we use `PlaceConverter`in these resources:
 api.add_resource(PlaceItem, "/places/<place:place>/")
 api.add_resource(QueueCollection, "/places/<place:place>/queues/")
 ```
-We use place name to find certain place and then get either places information or its queues. Initially we had `QueueConverter` that worked via `queue_type` but after testing we found out that if two estasblishments have same queue types like "vip" or "general" that converter finds the first one even though the query has been made for different establishment. This is demostrated in the code below:
+We use place name to find certain place and then get either places information or its queues. Initially we had `QueueConverter` that worked via `queue_type` but after testing we found out that if two estasblishments have same queue types like "vip" or "general" that converter finds the first one even though the query has been made for different establishment. This is demostrated in the python shell code below:
 ```
 >>> response = client.get("/api/places/Bar1/queues/")
 >>> response.json
 [{'queue_type': 'General', 'people_count': 0, 'place': 'Bar1'}]
-
 >>> response = client.get("/api/places/Club1/queues/")
 >>> response.json
 [{'queue_type': 'General', 'people_count': 200, 'place': 'Club1'}, {'queue_type': 'VIP', 'people_count': 100, 'place': 'Club1'}]
