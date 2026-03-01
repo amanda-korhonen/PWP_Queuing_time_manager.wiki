@@ -406,4 +406,5 @@ Then I started to test the code and found the bug desgribed in section `URL Conv
 |Added pylint setupfile and tested things with it|Amanda|1h|
 |Tested & modified how resources work (deleted queueconverter), wrote Wiki|Amanda|4h|
 |Wrote wiki, schema validation|Eira|1h|
+|Added logic for calculating the fullness of an establishment|Eira|1.5h|
 ||||
