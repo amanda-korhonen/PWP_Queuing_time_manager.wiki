@@ -393,6 +393,8 @@ class QueueConverter(BaseConverter):
 ```
 Then I started to test the code and found the bug desgribed in section `URL Converters` then I made modifications to the code according to the excersises and the suggestions I got from AI to fix get, put and delete that QueueItem had. Then tested things again and it worked like it supposed to. 
 
+Testing revealed we had issues with adding fullness info in a way that made sense so we asked chatGPT: "can i append fullness after calling serialize" and gave it our serialize function and get function. Based on the response we decided to add calculating the fullness straight to the serialize function.
+
 ---
 
 # Resources allocation
@@ -409,3 +411,4 @@ Then I started to test the code and found the bug desgribed in section `URL Conv
 |Wrote wiki, schema validation|Eira|1h|
 |Added logic for calculating the fullness of an establishment|Eira|1.5h|
 |Studied caching and tried applying it into our situation theoretically|Amanda|3,5h|
+|Implemented database testing and minor fixes to code|Leon|4h|
