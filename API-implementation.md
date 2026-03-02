@@ -60,7 +60,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |A spesific establishment|"/places/<place:place>/"|Shows information of a spesific establishment| GET, PUT, DELETE|Yes|
 |All queues of an establishment|"/places/<place:place>/queues/"|Shows all queues of a spesific establishment| GET, POST |Yes|
 |Queue type|"/places/<place:place>/queues/<string:queue_type>/"|Shows the type(s) of queue(s) of a spesific establishment|GET, PUT, DELETE|Yes|
-|Location places|"/locations/"|Returns all places in each location|GET|Yes|
+|Locations|"/locations/"|Returns all places in each location|GET|Yes|
+|Location places|"/locations/<string:location>/"|Returns all places in spesific location|GET|Yes|
 
 ---
 
