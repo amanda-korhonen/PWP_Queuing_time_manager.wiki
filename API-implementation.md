@@ -157,10 +157,7 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-The Queuing Time Manager API is created for a Programmable Web course that focuses on REST APIs. Here are some REST principles our API meets:
-
-**1. Addressability **
-In the course material, addressability is defined as ”everything should be presented as resources with URIs so that every possible action can be given an address”. Addressability can be seen, for example, in the API resources. Every resource has a unique path:  
+The Queuing Time Manager API is created for a Programmable Web course that focuses on REST APIs. For example, our API meets the addressability principle. In the course material, addressability is defined as ”everything should be presented as resources with URIs so that every possible action can be given an address”. Addressability can be seen, for example, in the API resources. Every resource has a unique path:  
 
 ```
 api.add_resource(PlaceCollection, "/places/" ) 
@@ -171,10 +168,8 @@ api.add_resource(LocationCollection, "/locations/") 
 api.add_resource(LocationItem, "/locations/<string:location>/") 
 ```
 
-**2. Uniform Interface** 
-Our API uses a uniform interface, as we utilize HTTP methods GET, POST, PUT, and DELETE to perform operations. The idea of the uniform interface is that the HTTP methods act as verbs of the API, and ”behave in the same standardized way”.   For example, in the file place.py, class PlaceCollection, the GET method returns a variable response_data, where the representation of an establishment is. The method does not change anything; it just gets the representation by calling the serializer function. In the same class, the POST method allows one to create an instance (aka a new establishment) that belongs to the PlaceCollection.  When we look at the other class, PlaceItem, we can see there is a PUT method. This allows one to replace the target resource with a new presentation, which, in practice, means changing the representation of an existing establishment. In the same class, there is also a DELETE method. It can be used to delete an establishment. In addition, our API may also utilize HTTP PATCH in the future.  
+Our API also uses a uniform interface, as we utilize HTTP methods GET, POST, PUT, and DELETE to perform operations. The idea of the uniform interface is that the HTTP methods act as verbs of the API, and ”behave in the same standardized way”.   For example, in the file place.py, class PlaceCollection, the GET method returns a variable response_data, where the representation of an establishment is. The method does not change anything; it just gets the representation by calling the serializer function. In the same class, the POST method allows one to create an instance (aka a new establishment) that belongs to the PlaceCollection.  When we look at the other class, PlaceItem, we can see there is a PUT method. This allows one to replace the target resource with a new presentation, which, in practice, means changing the representation of an existing establishment. In the same class, there is also a DELETE method. It can be used to delete an establishment. In addition, our API may also utilize HTTP PATCH in the future.  
 
-**3. Statelessness **
 Statelessness in REST means that the server does not remember previous requests, and all requests sent by the client are independent of other requests. The server in our implementation uses API keys, such as primary keys and foreign keys, to track when a user is logged in. The API keys are defined for each database model in the file database.py. For example:  
 
 ```
@@ -183,9 +178,23 @@ queue_type = db.Column(db.String(20), nullable=False)
 people_count = db.Column(db.Integer, nullable=False)
 place_id = db.Column(db.Integer, db.ForeignKey("place.id", ondelete="CASCADE"), nullable=False)
 ```
-
-4. Connectedness
-
+Connectedness is stated in the course material as follows: "there for each resource in the API, there must exist a path from every other resource to get there by following hypermedia links". In our case, there are no hypermedia links, but for example, since the serialize() of the place returns
+```
+return {
+            "name": self.name,
+            "capacity": self.capacity,
+            "people_count": self.people_count,
+            "place_type": self.place_type,
+            "location": self.location,
+            "fullness": fullness
+        }
+```
+and our API supports HTTP structures to resources such as.
+```
+api.add_resource(PlaceCollection, "/places/" )
+api.add_resource(PlaceItem, "/places/<place:place>/")
+```
+This allows the client to return from the individual resource to the collection that uses the same endpoint (/places).
 ---
 
 ## Extras
