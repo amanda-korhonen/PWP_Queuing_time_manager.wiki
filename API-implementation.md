@@ -136,6 +136,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
+Making the database testing revealed a minor flaw in our database models. We had forgotten to include unique=true in our user model and useList false in place model to create a one-to-one relationship. That was fixed and then tested. 
+
 ---
 
 ## REST conformance
@@ -410,6 +412,7 @@ omit =
 |Get started on view functions|Teemu|1h|
 |Implemented view functions, utils and api|Amanda|3h| 
 |Added functions serialize, deserialize and json_schema for model Queue|Eira|1h|
+|Serialize, deserialize, json_schema for Place model|Leon|1h|
 |Pylint fixes, code layout, documentation, coding|Amanda, Eira, Leon, Teemu|3h|
 |Fixing the API, documentation, implementing resource tests|Teemu|7h|
 |Added pylint setupfile and tested things with it|Amanda|1h|
@@ -417,4 +420,4 @@ omit =
 |Wrote wiki, schema validation|Eira|1h|
 |Added logic for calculating the fullness of an establishment|Eira|1.5h|
 |Studied caching and tried applying it into our situation theoretically|Amanda|3,5h|
-|Implemented database testing and minor fixes to code|Leon|4h|
+|Implemented database testing and fixes to code|Leon|5h|
