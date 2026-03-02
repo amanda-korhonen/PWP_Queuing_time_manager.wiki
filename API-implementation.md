@@ -194,7 +194,9 @@ and our API supports HTTP structures to resources such as.
 api.add_resource(PlaceCollection, "/places/" )
 api.add_resource(PlaceItem, "/places/<place:place>/")
 ```
+
 This allows the client to return from the individual resource to the collection that uses the same endpoint (/places).
+
 ---
 
 ## Extras
