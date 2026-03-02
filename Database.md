@@ -108,7 +108,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|positive or negative whole number|an id number to identify a user who manages a specific place|-|primary_key=True|
 |password|string|60 chars|the user's hashed password|not nullable|-| 
-|place_id|integer|positive or negative whole number|connects the user to a specific place using foreign key|not nullable|ForeignKey("place.id", ondelete="CASCADE")| 
+|place_id|integer|positive or negative whole number|connects the user to a specific place using foreign key|not nullable, unique=True|ForeignKey("place.id", ondelete="CASCADE")| 
 
 
 ![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/db_relation_v1.png)
