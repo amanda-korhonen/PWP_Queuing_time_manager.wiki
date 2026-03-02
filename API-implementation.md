@@ -54,14 +54,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
+|  Resource name       | Resource URL | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |All establishments|"/places/"    |Shows all establishments|GET, POST|Yes|
-|A spesific establishment|"/places/<place:place>/"|Shows information of a spesific establishment| GET, PUT, DELETE|Yes|
-|All queues of an establishment|"/places/<place:place>/queues/"|Shows all queues of a spesific establishment| GET, POST |Yes|
-|Queue type|"/places/<place:place>/queues/<string:queue_type>/"|Shows the type(s) of queue(s) of a spesific establishment|GET, PUT, DELETE|Yes|
+|A specific establishment|"/places/<place:place>/"|Shows information of a specific establishment| GET, PUT, DELETE|Yes|
+|All queues of an establishment|"/places/<place:place>/queues/"|Shows all queues of a specific establishment| GET, POST |Yes|
+|Queue type|"/places/<place:place>/queues/<string:queue_type>/"|Shows the type(s) of queue(s) of a specific establishment|GET, PUT, DELETE|Yes|
 |Locations|"/locations/"|Returns all places in each location|GET|Yes|
-|Location places|"/locations/<string:location>/"|Returns all places in spesific location|GET|Yes|
+|Location places|"/locations/<string:location>/"|Returns all places in specific location|GET|Yes|
 
 ---
 
@@ -387,7 +387,9 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-Currently caching is implemented only in the /api/places/ GET method. It is the same as in Exercise 2 github example, but a bit simpler and it has a timeout of 30 seconds (as a test). This was implemented mostly for the fun of it, since it's relatively simple and gives some idea about its usage. We are still in the process of deciding, whether a full caching implementation should be added or not. It's tricky to justify caching vs. no caching when trying to take into account the potential traffic if this were an actual API in production. Nonetheless, regarding our case, a short (5-15 minutes) cache feels like it would serve our purpose well. The caching time would probably be same for every GET method as a "universal" solution, since they're closely connected to each other. A more dynamic (and more complex) usage could include changing the caching duration depending on the weekday, since many establishments are a lot more busy during weekends.
+The general explanation for each GET method can be seen from the Implemented Resources at the start of the document.
+
+Currently caching is implemented only in the /api/places/ GET method. It is the same as in Exercise 2 GitHub example, but a bit simpler and it has a timeout of 30 seconds (as a test). This was implemented mostly for the fun of it, since it's relatively simple and gives some idea about its usage. We are still in the process of deciding, whether a full caching implementation should be added or not. It's tricky to justify caching vs. no caching when trying to take into account the potential traffic if this were an actual API in production. Nonetheless, regarding our case, a short (5-15 minutes) cache feels like it would serve our purpose well. The caching time would probably be same for every GET method as a "universal" solution, since they're closely connected to each other (e.g, when a queue shortens, people get in, people_count changes). A more dynamic (and more complex) usage could include changing the caching duration depending on the weekday, since many establishments are a lot more busy during weekends.
 
 ---
 
