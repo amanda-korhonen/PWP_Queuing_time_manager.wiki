@@ -462,4 +462,4 @@ omit =
 |Studied caching and tried applying it into our situation theoretically|Amanda|3,5h|
 |Implemented database testing and fixes to code|Leon|5h|
 |Wrote wiki|Eira|3.5h|
-|Group work: location, README, finalizing code|Amanda, Eira, Leon, Teemu|2,5h|
+|Group work: location, README, finalizing code|Amanda, Leon, Teemu|2,5h|
