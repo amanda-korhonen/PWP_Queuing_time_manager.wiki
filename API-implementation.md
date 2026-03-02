@@ -395,6 +395,12 @@ Then I started to test the code and found the bug desgribed in section `URL Conv
 
 Testing revealed we had issues with adding fullness info in a way that made sense so we asked chatGPT: "can i append fullness after calling serialize" and gave it our serialize function and get function. Based on the response we decided to add calculating the fullness straight to the serialize function.
 
+We needed the coverage to ignore the db_populate.py file since it is not necessary to test it. Asked chatgpt "Does pytest have an ignore function so that the db_populate.py is not taken into consideration in the test coverage". It instructed to create a .coveragerc -file in the project root with this code snippet inside it:
+```
+[run]
+omit =
+    queuinghub/db_populate.py
+```
 ---
 
 # Resources allocation
