@@ -463,3 +463,4 @@ omit =
 |Implemented database testing and fixes to code|Leon|5h|
 |Wrote wiki|Eira|3.5h|
 |Group work: location, README, finalizing code|Amanda, Leon, Teemu|2,5h|
+|Edited docstrings for public methods/functions|Amanda|1h|
