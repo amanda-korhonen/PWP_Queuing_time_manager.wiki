@@ -138,7 +138,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-Making the database testing revealed a minor flaw in our database models. We had forgotten to include unique=true in our user model and useList false in place model to create a one-to-one relationship. That was fixed and then tested. 
+Making the database testing revealed a minor flaw in our database models. We had forgotten to include unique=true in our user model and useList=false in place model to create a one-to-one relationship. That was fixed and then tested. 
 
 ---
 
