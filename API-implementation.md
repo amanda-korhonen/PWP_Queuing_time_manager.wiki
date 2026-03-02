@@ -56,8 +56,10 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|All establishments|"/places/"    |Shows all establishments|GET, POST|Yes|
+|A spesific establishment|"/places/<place:place>/"|Shows information of a spesific establishment| GET, PUT, DELETE|Yes|
+|All queues of an establishment|"/places/<place:place>/queues/"|Shows all queues of a spesific establishment| GET, POST |Yes|
+|Queue type|"/places/<place:place>/queues/<string:queue_type>/"|Shows the type(s) of queue(s) of a spesific establishment|GET, PUT, DELETE|Yes|
 
 ---
 
