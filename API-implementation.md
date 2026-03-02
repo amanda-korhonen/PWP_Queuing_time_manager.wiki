@@ -387,7 +387,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+Currently caching is implemented only in the /api/places/ GET method. It is the same as in Exercise 2 github example, but a bit simpler and it has a timeout of 30 seconds (as a test). This was implemented mostly for the fun of it, since it's relatively simple and gives some idea about its usage. We are still in the process of deciding, whether a full caching implementation should be added or not. It's tricky to justify caching vs. no caching when trying to take into account the potential traffic if this were an actual API in production. Nonetheless, regarding our case, a short (5-15 minutes) cache feels like it would serve our purpose well. The caching time would probably be same for every GET method as a "universal" solution, since they're closely connected to each other. A more dynamic (and more complex) usage could include changing the caching duration depending on the weekday, since many establishments are a lot more busy during weekends.
 
 ---
 
@@ -454,7 +454,7 @@ omit =
 |Added functions serialize, deserialize and json_schema for model Queue|Eira|1h|
 |Serialize, deserialize, json_schema for Place model|Leon|1h|
 |Pylint fixes, code layout, documentation, coding|Amanda, Eira, Leon, Teemu|3h|
-|Fixing the API, documentation, implementing resource tests|Teemu|7h|
+|Fixing the API, documentation, implementing resource tests, locations resource, cache|Teemu|10h|
 |Added pylint setupfile and tested things with it|Amanda|1h|
 |Tested & modified how resources work (deleted queueconverter), wrote Wiki|Amanda|4h|
 |Wrote wiki, schema validation|Eira|1h|
