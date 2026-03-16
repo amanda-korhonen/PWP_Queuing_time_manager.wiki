@@ -481,3 +481,4 @@ omit =
 |Wrote wiki|Eira|3.5h|
 |Group work: location, README, finalizing code|Amanda, Leon, Teemu|2,5h|
 |Edited docstrings for public methods/functions|Amanda|1h|
+|Edited project according to meeting notes|Amanda, Eira, Leon, Teemu|2h|
