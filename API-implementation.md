@@ -180,9 +180,19 @@ queue_type = db.Column(db.String(20), nullable=False)
 people_count = db.Column(db.Integer, nullable=False)
 place_id = db.Column(db.Integer, db.ForeignKey("place.id", ondelete="CASCADE"), nullable=False)
 ```
-Connectedness is stated in the course material as follows: "there for each resource in the API, there must exist a path from every other resource to get there by following hypermedia links". In our case, there are no hypermedia links, but for example, since the serialize() of the place returns
+Connectedness is stated in the course material as follows: "there for each resource in the API, there must exist a path from every other resource to get there...". In our case, we display our linked resources in Place.serialize() function by using URI that connects to the relevant resource. 
+
 ```
-return {
+        if short_form: 
+            # get places URI
+            uri = "/api/places/" + self.name + "/"
+
+            return {
+                "name": self.name, 
+                "URI": uri
+            }    
+        
+        return {
             "name": self.name,
             "capacity": self.capacity,
             "people_count": self.people_count,
@@ -191,13 +201,16 @@ return {
             "fullness": fullness
         }
 ```
-and our API supports HTTP structures to resources such as.
+Our API supports HTTP structures to resources such as.
+
 ```
 api.add_resource(PlaceCollection, "/places/" )
 api.add_resource(PlaceItem, "/places/<place:place>/")
 ```
 
-This allows the client to return from the individual resource to the collection that uses the same endpoint (/places).
+This allows the client to return from the individual resource to the collection that uses the same endpoint (/places). 
+
+**MORE EXAMPLES IN README**
 
 ---
 
