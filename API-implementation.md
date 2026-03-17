@@ -172,14 +172,8 @@ api.add_resource(LocationItem, "/locations/<string:location>/") 
 
 Our API also uses a uniform interface, as we utilize HTTP methods GET, POST, PUT, and DELETE to perform operations. The idea of the uniform interface is that the HTTP methods act as verbs of the API, and ”behave in the same standardized way”.   For example, in the file place.py, class PlaceCollection, the GET method returns a variable response_data, where the representation of an establishment is. The method does not change anything; it just gets the representation by calling the serializer function. In the same class, the POST method allows one to create an instance (aka a new establishment) that belongs to the PlaceCollection.  When we look at the other class, PlaceItem, we can see there is a PUT method. This allows one to replace the target resource with a new presentation, which, in practice, means changing the representation of an existing establishment. In the same class, there is also a DELETE method. It can be used to delete an establishment. In addition, our API may also utilize HTTP PATCH in the future.  
 
-Statelessness in REST means that the server does not remember previous requests, and all requests sent by the client are independent of other requests. The server in our implementation uses API keys, such as primary keys and foreign keys, to track when a user is logged in. The API keys are defined for each database model in the file database.py. For example:  
+Statelessness in REST means that the server does not remember previous requests, and all requests sent by the client are independent of other requests. In our implementation, when a client first requests information about an establishment (e.g., Bar1), the API returns a URI that points to Bar1. After that, if the client requests information about Bar1 and Bar2, the API can't "reuse" the previous output from the first request. Instead, the API will have to go and search for the information again for both Bar1 and Bar2 because the API doesn't remember the client's previous requests. Therefore, there is no causal relationship between clients' requests 1 and 2. 
 
-```
-id = db.Column(db.Integer, primary_key=True)
-queue_type = db.Column(db.String(20), nullable=False)
-people_count = db.Column(db.Integer, nullable=False)
-place_id = db.Column(db.Integer, db.ForeignKey("place.id", ondelete="CASCADE"), nullable=False)
-```
 Connectedness is stated in the course material as follows: "there for each resource in the API, there must exist a path from every other resource to get there...". In our case, we display our linked resources in Place.serialize() function by using URI that connects to the relevant resource. 
 
 ```
@@ -482,3 +476,4 @@ omit =
 |Group work: location, README, finalizing code|Amanda, Leon, Teemu|2,5h|
 |Edited docstrings for public methods/functions|Amanda|1h|
 |Edited project according to meeting notes|Amanda, Eira, Leon, Teemu|2h|
+|Edited statelessness according to meeting notes|Eira|0.25h|
