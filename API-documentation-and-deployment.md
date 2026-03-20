@@ -164,7 +164,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Started the .yml s|Amanda, Eira, Leon, Teemu|2.0h| 
 |||| 
 |||| 
 |||| 
