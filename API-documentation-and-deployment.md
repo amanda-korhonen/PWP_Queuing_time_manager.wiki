@@ -165,6 +165,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Started the .yml s|Amanda, Eira, Leon, Teemu|2.0h| 
-|Wrote documentation: Queue's debugged|Amanda|4h| 
-|||| 
+|Wrote documentation: Queue's and debugging|Amanda|4h| 
+||||
 |||| 
