@@ -169,6 +169,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |Group work: planning documentation & deployment|Amanda, Eira, Leon, Teemu|2h|
 |Did Queue Item & Collection YML's|Amanda|1h|
 |base.yaml & flasgger troubleshooting|Teemu|2h|
-||||
+|Finished Place Item and Collection YML's|Eira|1h|
 ||||
 ||||
