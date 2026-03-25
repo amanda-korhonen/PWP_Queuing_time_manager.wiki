@@ -170,5 +170,5 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |Did Queue Item & Collection YML's|Amanda|1h|
 |base.yaml & flasgger troubleshooting|Teemu|2h|
 |Finished Place Item and Collection YML's|Eira|1h|
-||||
+|location item and location collection YML's|Leon|1h|
 ||||
