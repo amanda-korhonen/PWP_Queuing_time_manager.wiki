@@ -164,7 +164,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Started the .yml s|Amanda, Eira, Leon, Teemu|2.0h|
+|Started the .yml s|Amanda, Eira, Leon, Teemu|2h|
 |Wrote documentation: Queue's and debugging|Amanda|4h|
 |Group work: planning documentation & deployment|Amanda, Eira, Leon, Teemu|2h|
 |Did Queue Item & Collection YML's|Amanda|1h|
@@ -172,3 +172,5 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |Finished Place Item and Collection YML's|Eira|1h|
 |location item and location collection YML's|Leon|1h|
 |deployment|Leon, Amanda, Eira, Teemu|3h|
+|Cleaning up repository and edited gitignore| Eira | 0.5h|
+|edited readme and started deployment architecture diagram| Eira |1h|
