@@ -131,9 +131,11 @@ To run the web API, we needed Python, our third tool. With Python, we were also 
 
 Gunicorn, on the other hand, runs the Python web application. It also handles the incoming HTTP requests. We used Supervisor to make sure that Gunicorn is running, also when updating the configurations. Other WSGIs that could be used are Waitress and uWSGI. When connecting to the VM remotely, we used SSH key pairs. That provided us a secure way to give remote administration rights and authenticate it. An alternative to SSH, could be a login with a password. 
 
-When we made the API visible so it can be found in the internet, we used NGINX. It handles static files and HTTPS and forwards the HTTP requests for Gunicorn. Other example tools that could have been used instead of NGING are Apache HTTP Server and Caddy. 
+When we made the API visible so it can be found in the internet, we used NGINX. It handles static files and HTTPS and forwards the HTTP requests for Gunicorn. Other example tools that could have been used instead of NGINX are Apache HTTP Server and Caddy. 
 
 In addition, Git was used to download the repository where all the files for the API are, and our API uses Flask in its implementation. 
+
+Latest development for the API was self-hosting. This was done the same as before, using a Ubuntu virtual machine, setting up gunicorn, supervisor, then nginx. One difference compared to the regular setup routine was to configure the virtual machine to use bridged adapter instead of NAT. After these steps, port-forwarding was done through the router, a domain name was acquired from noip.com and DDNS was set up from the router settings. Last step was to implement nginx to use HTTPS, which was done by applying for certificate files from letsencrypt.com.
 ---
 
 ## Deployment
