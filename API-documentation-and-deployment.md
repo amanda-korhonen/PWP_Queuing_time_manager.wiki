@@ -67,6 +67,9 @@ For all resources you must cover:
 
 ---
 
+Documentation can be found, for example, at http://floating-IP/apidocs
+
+The floating-IP should be replaced by your public floating IP address that is assigned to the virtual machine.
 
 :pencil2: <em>Put the link to your API documentation here</em>
 
@@ -97,6 +100,8 @@ You must provide an architecture diagram of the system ready for production depl
 
 :pencil2: *Add your diagram here*
 
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/deployment.png)
+
 ---
 
 ### Tools description
@@ -114,9 +119,19 @@ List all components you are using and a description of the role and functionalit
 </details>
 
 ---
+To deploy our API, we used multiple tools to complete the setup. We utilized mainly tools that were either required or recommended in the course material.
 
-:pencil2: *Add your text here*
+The first tool used was VirtualBox to run a Linux environment on one's computer. By doing the deployment process inside the VirtualBox, the operating system in one's computer did not have to be compatible with Linux andone doesn't have to worry about installing all the tools directly into their personal computer's operating system. The course staff had made a ready-to-use VirtualBox for the students, but one could also use, for example, UTM instead of VirtualBox. 
 
+The second tool used was Ubuntu. It acts as the operating system inside VirtualBox and provides the "environment" for services to run. We chose to use Ubuntu, since it was assumed and all the examples were for VirtualBox with Ubuntu. Ubuntu is also compatible with many tools that we are going to talk about later on. In addition, of course, one can go for Debian or Arch Linux for the operating system. 
+
+To run the web API, we needed Python, our third tool. With Python, we were also able to install other required tools, such as OpenStack CLI and Gunicorn. The OpenStack was given and instructed on the course material. By utilizing OpenStack, we were able to create a cloud VM and manage cloud resources in cPouta. Other alternatives for OpenStack are Google Cloud Platform and Microsoft Azure. The cPouta provides us with a cloud infrastructure to run our VM publicly on the internet. 
+
+Gunicorn, on the other hand, runs the Python web application. It also handles the incoming HTTP requests. We used Supervisor to make sure that Gunicorn is running, also when updating the configurations. Other WSGIs that could be used are Waitress and uWSGI. When connecting to the VM remotely, we used SSH key pairs. That provided us a secure way to give remote administration rights and authenticate it. An alternative to SSH, could be a login with a password. 
+
+When we made the API visible so it can be found in the internet, we used NGINX. It handles static files and HTTPS and forwards the HTTP requests for Gunicorn. Other example tools that could have been used instead of NGING are Apache HTTP Server and Caddy. 
+
+In addition, Git was used to download the repository where all the files for the API are, and our API uses Flask in its implementation. 
 ---
 
 ## Deployment
@@ -174,3 +189,4 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |deployment|Leon, Amanda, Eira, Teemu|3h|
 |Cleaning up repository and edited gitignore| Eira | 0.5h|
 |edited readme and started deployment architecture diagram| Eira |1h|
+|Readme and wiki|Eira|4h|
