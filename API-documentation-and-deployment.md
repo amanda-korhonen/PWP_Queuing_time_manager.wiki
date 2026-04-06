@@ -172,7 +172,12 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil:
+
+We debugged a problem using Copilot where I was not able to put sudo password in Pouta VM. I asked '''
+is this step mandatory I do not get my password right: exec su -p $USER _
+'''
+Copilot answered that the step was not mandatory and suggested that if I see the user using id everything is as it should be. That is because after failing the sudo password the Pouta VM disconnected me from it and after that the user became visible. 
 
 ---
 
