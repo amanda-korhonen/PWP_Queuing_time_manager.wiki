@@ -71,6 +71,8 @@ Documentation can be found, for example, at http://floating-IP/apidocs
 
 The floating-IP should be replaced by your public floating IP address that is assigned to the virtual machine.
 
+Currently, the API is self-hosted (but not necessarily running) and the documentation can be found at https://queueapp.dnss.net/apidocs/
+
 :pencil2: <em>Put the link to your API documentation here</em>
 
 
