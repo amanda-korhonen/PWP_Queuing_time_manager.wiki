@@ -197,3 +197,4 @@ AI (ChatGPT) was also used to streamline the setup scripts. It was prompted with
 |Cleaning up repository and edited gitignore| Eira | 0.5h|
 |edited readme and started deployment architecture diagram| Eira |1h|
 |Readme and wiki|Eira|4h|
+|Self-hosting the API, last-minute flasgger fixes| Teemu |5h|
