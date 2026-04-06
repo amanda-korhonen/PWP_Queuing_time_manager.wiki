@@ -179,6 +179,8 @@ is this step mandatory I do not get my password right: exec su -p $USER _
 '''
 Copilot answered that the step was not mandatory and suggested that if I see the user using id everything is as it should be. That is because after failing the sudo password the Pouta VM disconnected me from it and after that the user became visible. 
 
+AI (ChatGPT) was also used to streamline the setup scripts. It was prompted with the first draft of the script file, which contained all the necessary steps (listed above) to deploy the API. AI returned a neatly structured scripts for the setup process. The response contained some minor errors (mostly regarding dependencies) which were then fixed manually.
+
 ---
 
 # Resources allocation
