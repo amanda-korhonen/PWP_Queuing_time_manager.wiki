@@ -248,7 +248,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Ideation of Client structure|Amanda, Eira, Leon, Teemu|1,75 h| 
 |||| 
 |||| 
 |||| 
