@@ -249,7 +249,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Ideation of Client structure|Amanda, Eira, Leon, Teemu|1,75 h| 
-|||| 
+|Studying JavaScript, implemented client api.js|Amanda|4h| 
 |||| 
 |||| 
 |||| 
