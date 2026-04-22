@@ -243,6 +243,9 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+Used copilot to help me setup ESlint to use it for linting JavaScript prompt: how to use eslint to check this code in terminal?
+
+
 ---
 
 # Resources allocation
