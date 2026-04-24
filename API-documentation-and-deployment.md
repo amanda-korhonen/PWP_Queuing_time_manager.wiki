@@ -121,21 +121,22 @@ List all components you are using and a description of the role and functionalit
 </details>
 
 ---
-To deploy our API, we used multiple tools to complete the setup. We utilized mainly tools that were either required or recommended in the course material.
+To deploy our API, we used multiple tools to complete the setup. At first, we tried to deploy our API using cPouta and OpenStack. For the first attempt, the list of components and descriptions looked like this:
 
-The first tool used was VirtualBox to run a Linux environment on one's computer. By doing the deployment process inside the VirtualBox, the operating system in one's computer did not have to be compatible with Linux andone doesn't have to worry about installing all the tools directly into their personal computer's operating system. The course staff had made a ready-to-use VirtualBox for the students, but one could also use, for example, UTM instead of VirtualBox. 
+`The first tool used was VirtualBox to run a Linux environment on one's computer. By doing the deployment process inside the VirtualBox, the operating system in one's computer does not have to be compatible with Linux, and one doesn't have to worry about installing all the tools directly into their personal computer's operating system. The course staff had made a ready-to-use VirtualBox for the students. `
 
-The second tool used was Ubuntu. It acts as the operating system inside VirtualBox and provides the "environment" for services to run. We chose to use Ubuntu, since it was assumed and all the examples were for VirtualBox with Ubuntu. Ubuntu is also compatible with many tools that we are going to talk about later on. In addition, of course, one can go for Debian or Arch Linux for the operating system. 
+`The second tool used was Ubuntu. It acts as the operating system inside VirtualBox and provides the "environment" for services to run. We chose to use Ubuntu, since it was assumed and all the examples were for VirtualBox with Ubuntu. Ubuntu is also compatible with many tools that we are going to talk about later on. `
 
-To run the web API, we needed Python, our third tool. With Python, we were also able to install other required tools, such as OpenStack CLI and Gunicorn. The OpenStack was given and instructed on the course material. By utilizing OpenStack, we were able to create a cloud VM and manage cloud resources in cPouta. Other alternatives for OpenStack are Google Cloud Platform and Microsoft Azure. The cPouta provides us with a cloud infrastructure to run our VM publicly on the internet. 
+`To run the web API, we needed Python, our third tool. With Python, we were also able to install other required tools, such as OpenStack CLI and Gunicorn. The OpenStack was given and instructed on the course material. By utilizing OpenStack, we were able to create a cloud VM and manage cloud resources in cPouta. Other alternatives for OpenStack are Google Cloud Platform and Microsoft Azure. The cPouta provides us with a cloud infrastructure to run our VM publicly on the internet. `
 
-Gunicorn, on the other hand, runs the Python web application. It also handles the incoming HTTP requests. We used Supervisor to make sure that Gunicorn is running, also when updating the configurations. Other WSGIs that could be used are Waitress and uWSGI. When connecting to the VM remotely, we used SSH key pairs. That provided us a secure way to give remote administration rights and authenticate it. An alternative to SSH, could be a login with a password. 
+`Gunicorn, on the other hand, runs the Python web application. It also handles the incoming HTTP requests. We used Supervisor to make sure that Gunicorn is running, also when updating the configurations. Other WSGIs that could be used are Waitress and uWSGI. When connecting to the VM remotely, we used SSH key pairs. That provided us a secure way to give remote administration rights and authenticate it. An alternative to SSH, could be a login with a password. `
 
-When we made the API visible so it can be found in the internet, we used NGINX. It handles static files and HTTPS and forwards the HTTP requests for Gunicorn. Other example tools that could have been used instead of NGINX are Apache HTTP Server and Caddy. 
+`When we made the API visible so it can be found on the internet, we used NGINX. It handles static files and HTTPS and forwards the HTTP requests for Gunicorn. Other example tools that could have been used instead of NGINX are Apache HTTP Server and Caddy. `
 
-In addition, Git was used to download the repository where all the files for the API are, and our API uses Flask in its implementation. 
+`In addition, Git was used to download the repository where all the files for the API are, and our API uses Flask in its implementation. `
 
-Latest development for the API was self-hosting. This was done the same as before, using a Ubuntu virtual machine, setting up gunicorn, supervisor, then nginx. One difference compared to the regular setup routine was to configure the virtual machine to use bridged adapter instead of NAT. After these steps, port-forwarding was done through the router, a domain name was acquired from noip.com and DDNS was set up from the router settings. Last step was to implement nginx to use HTTPS, which was done by applying for certificate files from letsencrypt.com.
+
+**NEVERTHELESS**, we ended up self-hosting the API and do not use cPota nor OpenStack. The self-hosting was done similarly using a Ubuntu virtual machine, setting up gunicorn, supervisor, and then nginx. One difference compared to the regular setup routine was to configure the virtual machine to use bridged adapter instead of NAT. After these steps, port-forwarding was done through the router, a domain name was acquired from noip.com and DDNS was set up from the router settings. Last step was to implement nginx to use HTTPS, which was done by applying for certificate files from letsencrypt.com.
 
 ---
 
@@ -203,3 +204,4 @@ AI (ChatGPT) was also used to streamline the setup scripts. It was prompted with
 |edited readme and started deployment architecture diagram| Eira |1h|
 |Readme and wiki|Eira|4h|
 |Self-hosting the API, last-minute flasgger fixes| Teemu |5h|
+|Edited Tools description according to the meeting notes|Eira|0.5h|
