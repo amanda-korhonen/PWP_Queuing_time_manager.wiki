@@ -205,3 +205,4 @@ AI (ChatGPT) was also used to streamline the setup scripts. It was prompted with
 |Readme and wiki|Eira|4h|
 |Self-hosting the API, last-minute flasgger fixes| Teemu |5h|
 |Edited Tools description according to the meeting notes|Eira|0.5h|
+|Fixed PUT returns and test|Leon|0.75h|
