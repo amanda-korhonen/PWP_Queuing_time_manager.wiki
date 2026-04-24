@@ -256,4 +256,4 @@ Used copilot to help me setup ESlint to use it for linting JavaScript prompt: "h
 |Studying JavaScript, implemented client api.js|Amanda|4h| 
 |Studyed and Initalized ESLint for project|Amanda|1h| 
 |home.js ans home.html|Eira|2h| 
-|Javascript and html for create and edit pages|Leon|2h| 
+|Javascript and html for create and edit pages|Leon|3h| 
