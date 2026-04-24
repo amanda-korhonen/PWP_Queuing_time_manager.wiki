@@ -243,7 +243,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
-Used copilot to help me setup ESlint to use it for linting JavaScript prompt: how to use eslint to check this code in terminal?
+Used copilot to help me setup ESlint to use it for linting JavaScript prompt: "how to use eslint to check this code in terminal?" and "should these lint tools and init scripts be in gitignore or should i initalize these for all of the project for all developers". These gave me step by step instructions to setup the ESLint and also gave me snippet to put into Gitignore.
 
 
 ---
@@ -253,6 +253,6 @@ Used copilot to help me setup ESlint to use it for linting JavaScript prompt: ho
 |:------: |:----------:|:----------------:|
 |Ideation of Client structure|Amanda, Eira, Leon, Teemu|1,75 h| 
 |Studying JavaScript, implemented client api.js|Amanda|4h| 
-|||| 
+|Studyed and Initalized ESLint for project|Amanda|1h| 
 |||| 
 |||| 
