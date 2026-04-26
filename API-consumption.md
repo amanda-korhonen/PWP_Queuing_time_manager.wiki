@@ -101,7 +101,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: TODO
 
 ---
 
@@ -122,6 +122,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 ---
 
 :pencil2: *Add your diagrams here*
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/queuing_manager_diagram.png)
 
 ## Client implementation
 
@@ -256,4 +257,5 @@ Used copilot to help me setup ESlint to use it for linting JavaScript prompt: "h
 |Studying JavaScript, implemented client api.js|Amanda|4h| 
 |Studyed and Initalized ESLint for project|Amanda|1h| 
 |home.js ans home.html|Eira|2h| 
-|Javascript and html for create and edit pages|Leon|3h| 
+|Javascript and html for create and edit pages|Leon|3h|
+|Group work on client|Amanda, Eira, Leon, Teemu|3,5h|
