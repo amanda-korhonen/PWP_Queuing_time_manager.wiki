@@ -111,7 +111,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |place_id|integer|positive or negative whole number|connects the user to a specific place using foreign key|not nullable, unique=True|ForeignKey("place.id", ondelete="CASCADE")| 
 
 
-![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/db_relation_v1.png)
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/db_relation_v1.png)
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
