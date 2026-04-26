@@ -259,3 +259,4 @@ Used copilot to help me setup ESlint to use it for linting JavaScript prompt: "h
 |home.js ans home.html|Eira|2h| 
 |Javascript and html for create and edit pages|Leon|3h|
 |Group work on client|Amanda, Eira, Leon, Teemu|3,5h|
+|Error messages for Input validation|Leon|0.5 h|
