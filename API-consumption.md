@@ -178,6 +178,10 @@ You must provide a description of the service. You must clarify which are the go
 
 :pencil2: *Write your description here*
 
+NOTE: The auxiliary service is not implemented in any way. The following is just a description of possibilities.
+
+The auxiliary service in question could be a sensor support. Since our API's use case includes keeping track of people counts of places and queues, using a sensor would be a realistic next step. It can be described quite simply: An establishment has a motion sensor that could count the people passing by and update the count in certain intervals to the API. If implemented, the communication could be done using MQTT (for example HiveMQ), where the API would subscribe to the sensors in use, and the sensors would publish information for the API. The API would then update the specific establishment/queue accordingly. 
+
 ---
 
 ### Functional requirements
