@@ -292,6 +292,8 @@ ChatGPT answered that "You are rendering objects directly as text". I edited the
 
 Used Chatgpt as help when debugging form.js, create.html, and edit.html.
 
+Used Copilot to document all Client javascript code prompt: I need to document my jacascript code can you write comments to the code as descibed here: For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail) //cut the code out
+
 ---
 
 # Resources allocation
