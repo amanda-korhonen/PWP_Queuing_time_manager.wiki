@@ -78,8 +78,19 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+|**Use case** | **API recource(s)**|
+|:-----------:|:------------------:|
+|View all places by location| GET |
+|Create a new place| POST |
+|View a place| GET |
+|Edit a place| PUT |
+|Delete a place| DELETE | 
+|Create a queue| POST |
+|Edit a queue| PUT |
+|Delete a queue| DELETE |
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/Use_case_diagram.jpg)
 
 ---
 
