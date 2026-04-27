@@ -61,6 +61,8 @@ You must provide a description of the application. You must clarify which are th
 ---
 Our client application is a frontend for our RESTful API that is designed for human use. It provides visual UI for viewing, creating and  manging queues stored in the database. The frontend client calls all of the RESTful API's endpoints in a logical way. You can navigate the web application from recources to other and manage the queues without further knowledge of the API itself.  We used JavaScript with html to code the client. 
 
+As the client was done, it was hosted with the API (previous deliverable) on a virtual machine. The setup is quite straightforward since basically after the API is deployed, you have to add a root for the client files in nginx config and make sure that you have separate routes for the api and the frontend. You also need to make sure, that the frontend tries to contact the API through the correct URL. All of this is streamlined using a script, which can be run after setting up the API (also has a script) in your desired deployment environment. More information can be found in README.md in the project root.
+
 ---
 ### Functional requirements
 
