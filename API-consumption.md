@@ -294,6 +294,10 @@ Used Chatgpt as help when debugging form.js, create.html, and edit.html.
 
 Used Copilot to document all Client javascript code prompt: I need to document my jacascript code can you write comments to the code as descibed here: For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail) //cut the code out
 
+ChatGPT was used for making the style for establishment.html and to generate establishment.js, more detailed prompts are discussed in the docstrings of the files.
+
+Claude was used to streamline the scripting process for the client_setup.sh script. It was prompted with the commands I used myself, resulting in mostly stylizing the script with echo calls and some neat features, like parameters for the script.
+
 ---
 
 # Resources allocation
