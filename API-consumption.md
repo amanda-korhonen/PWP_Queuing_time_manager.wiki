@@ -166,6 +166,18 @@ Draw the screen workflow of your client (show the possible screens that you can 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
 ---
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/client_home_page.png)
+---
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/client_create.png)
+---
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/client_bar1.png)
+---
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/client_edit_bari1.png)
+---
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/client_new_queue_bar1.png)
+---
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/client_edit_queue_bar1.png)
+---
 
 
 # Auxiliary Service
