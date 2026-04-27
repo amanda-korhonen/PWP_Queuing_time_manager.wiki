@@ -265,7 +265,7 @@ City2
 
 Why this happens?
 ```
-ChatGPT answered that "You are rendering objects directly as text", so I edited the code to handle the places as objects and also convert string into json if needed. 
+ChatGPT answered that "You are rendering objects directly as text". I edited the code to handle places as objects and to convert strings to JSON if needed, according to the step-by-step instructions provided.
 
 ---
 
