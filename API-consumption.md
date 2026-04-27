@@ -247,6 +247,25 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 Used copilot to help me setup ESlint to use it for linting JavaScript prompt: "how to use eslint to check this code in terminal?" and "should these lint tools and init scripts be in gitignore or should i initalize these for all of the project for all developers". These gave me step by step instructions to setup the ESLint and also gave me snippet to put into Gitignore.
 
+Debugged home.js with ChatGPT as I generated the code with it. Promt for debugging:
+
+```
+tested http://localhost:5500/templates/home.html and got 
+
+QueuingHub 
+Locations 
+City1 
+[object Object] 
+[object Object] 
+[object Object] 
+
+City2 
+[object Object] 
+[object Object]
+
+Why this happens?
+```
+ChatGPT answered that "You are rendering objects directly as text", so I edited the code to handle the places as objects and also convert string into json if needed. 
 
 ---
 
