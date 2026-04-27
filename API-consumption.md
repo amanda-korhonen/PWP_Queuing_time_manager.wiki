@@ -59,7 +59,6 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2:
 Our client application is a frontend for our RESTful API that is designed for human use. It provides visual UI for viewing, creating and  manging queues stored in the database. The frontend client calls all of the RESTful API's endpoints in a logical way. You can navigate the web application from recources to other and manage the queues without further knowledge of the API itself.  We used JavaScript with html to code the client. 
 
 ---
@@ -121,7 +120,6 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Add your diagrams here*
 ![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/queuing_manager_diagram.png)
 
 ## Client implementation
