@@ -308,3 +308,4 @@ Used Copilot to document all Client javascript code prompt: I need to document m
 |Group work on client|Amanda, Eira, Leon, Teemu|3,5h|
 |Error messages for Input validation|Leon|0.5 h|
 |Code and documentation|Leon, Eira, Amanda, Teemu|3h|
+|Added docstrings|Amanda|0.5h|
