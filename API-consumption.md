@@ -278,6 +278,8 @@ Why this happens?
 ```
 ChatGPT answered that "You are rendering objects directly as text". I edited the code to handle places as objects and to convert strings to JSON if needed, according to the step-by-step instructions provided.
 
+Used Chatgpt as help when debugging form.js, create.html, and edit.html.
+
 ---
 
 # Resources allocation
@@ -291,3 +293,4 @@ ChatGPT answered that "You are rendering objects directly as text". I edited the
 |Javascript and html for create and edit pages|Leon|3h|
 |Group work on client|Amanda, Eira, Leon, Teemu|3,5h|
 |Error messages for Input validation|Leon|0.5 h|
+|Code and documentation|Leon, Eira, Amanda, Teemu|3h|
