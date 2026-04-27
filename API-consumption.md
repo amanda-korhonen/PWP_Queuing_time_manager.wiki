@@ -100,8 +100,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: TODO
-
+![alt](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/blob/main/IMG/client_initial_plan.jpg)
 ---
 
 ### Screen workflow
