@@ -106,7 +106,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-Easiest part in my opinion was the group dynamics I think it was easy to distribute the work tasks amongst the group since we all were honest about our time and enegry levels throughout the course. I feel that when I had less time my group were willing to take little more work and vice versa. 
+Easiest part in my opinion was the group dynamics I think it was easy to distribute the work tasks amongst the group since we all were honest about our time and enegry levels throughout the course. I feel that when I had less time my group were willing to take little more work and vice versa. Othervice the cource was medium level difficulty most parts since you first learned through excercise and then did your own project work. 
 
 Hardest part was the API deployment. Our group had really hard time to delpoy the API via the instructions in Exe 3. Using Traditional Server VM and Supervisior. I think if we would have used Docker the deployment would have not been such a hassle. We used so many hours trying to write instructions / scripts to automaticate the steps. Also while doing the setup one time we couldn't even finish it due to teacher having the IP reserved for their own use. To clarify we trained the setup with localhost first but it was still so time consuming to deploy it and it left a bad taste to my mouth like this is not supposed to be this hard...
 
