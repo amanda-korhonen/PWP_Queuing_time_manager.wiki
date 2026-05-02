@@ -42,12 +42,10 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Student name: Amanda Korhonen
+## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+Amanda Korhonen
 
 ---
 ## Future Work
@@ -64,10 +62,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
+Main functionality that would be great if updated is an automatic sensor or AI powered system that counts how many people are in line and in the establishment. That upgrade would mean that a person would not need to update the Queuing Manager at all. Then the system would be improved even further if a queuing time model that predicts the time in minutes could also be implemented. Now the API just calculates fullness level and not how much the time it takes a person to get into the establishment.  
 
-
-
-:pencil2: *Write here your text*
+Furthermore, I think that integrating the system with actual establishments for example so that it would link to the establishments' website would be a good update, or the API could be integrated onto those websites as a little info box. Then the client user would have easier and faster time to see which places are worth visiting and approximately how long it would take to get into said establishment. 
 
 ---
 
@@ -86,8 +83,9 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+I would have chosen another API to implement altogether since my mates from another group actually made a useful API that can be actually used in for example guild events. I did not realize that asking someone what they would need could have been an option since our group realized what the assignment was all about after the first Excercise Lecture that Mika held.
 
-:pencil2: *Write here your text*
+To think about the API that we made I think we could have implemented better system for actually predicting the queuing times but this framework that we made is in my opinion really good and it has most of the cource requirements and some extras implemented. 
 
 ---
 
@@ -108,7 +106,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Easiest part in my opinion was the group dynamics I think it was easy to distribute the work tasks amongst the group since we all were honest about our time and enegry levels throughout the course. I feel that when I had less time my group were willing to take little more work and vice versa. 
+
+Hardest part was the API deployment. Our group had really hard time to delpoy the API via the instructions in Exe 3. Using Traditional Server VM and Supervisior. I think if we would have used Docker the deployment would have not been such a hassle. We used so many hours trying to write instructions / scripts to automaticate the steps. Also while doing the setup one time we couldn't even finish it due to teacher having the IP reserved for their own use. To clarify we trained the setup with localhost first but it was still so time consuming to deploy it and it left a bad taste to my mouth like this is not supposed to be this hard...
 
 ---
 
@@ -127,8 +127,11 @@ Make sincere comments about the course. How this course could be improved? What 
 </details>
 
 ---
+I really loved the pacing of the course and having the feedback sessions with a teacher was so good for learning and having the chance to improve is so good since that is the way to learn something. Having the exercises before the project work step by step was done nicely to actually have an idea what the project deadline was all about.
 
-:pencil2: *Write here your text*
+I think sometimes there were some information hidden in the Wiki sections that were not a part of the Lovelace requirements Like in DL 5 there is in one place a note that include pictures of the client in the Wiki but there is none in Lovelace. Another hidden thing was that in Wiki there is mention that you can not generate HTML dynamically and need to use Javascript also there is mention to check exe 4 and JavaScript is not teached in Exe4. [Chapter summary for DL 5](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/wiki/API-consumption)
+
+Also I think that after Exe4 it was way harder to implement our own client since I do not think that the examples provided in the excercse were relevant for our client application at all. I understand that we need to find information on our own but in the end of the cource we are rather exhausted so it was harder to start to learn JavaScript all of a sudden. But I do not know if exe 4 needs to be updated if somebody else will find it useful. 
 
 ---
 
