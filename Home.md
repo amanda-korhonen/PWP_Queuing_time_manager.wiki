@@ -6,6 +6,6 @@
 |Author 3 name| Teemu Puro         |                   
 |Author 4 name| Eira Paakkunainen         |                               
 |Evaluation mode |       |
-|API repo|               |
-|Client Repo|            |
+|API repo|[QueuingHub](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/tree/main/queuinghub)               |
+|Client Repo|[Client](https://github.com/amanda-korhonen/PWP_Queuing_time_manager/tree/main/client)            |
 |Auxiliary service repo| |                
