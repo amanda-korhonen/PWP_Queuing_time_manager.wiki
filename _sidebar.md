@@ -7,7 +7,7 @@
 * [DL5. API client and Auxiliary Service](API-consumption)
 * FINAL. Reflection and evaluation
   * [Reflection and feedback. Amanda Korhonen](reflection-and-feedback-1)
-  * [Reflection and feedback. Student 2](reflection-and-feedback-2)
+  * [Reflection and feedback. Leon Piikivi](reflection-and-feedback-2)
   * [Reflection and feedback. Student 3](reflection-and-feedback-3)
   * [Reflection and feedback. Eira Paakkunainen](reflection-and-feedback-Eira-Paakkunainen)
 * [Extra Work](extra_work)
