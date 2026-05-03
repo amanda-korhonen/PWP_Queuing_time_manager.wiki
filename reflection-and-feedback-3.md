@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Teemu Puro
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+First of all, I would like to see some kind of authentication system. Currently, the API and can be accessed and modified by anyone. We already have a user table in the database, so maybe the authentication could work as a unique API key per user, limiting modification access for the owner of the establishment only etc. (This would require handling secrets properly, which is not implemented at the moment.) Second idea, which is less important but would be nice nonetheless, would be an auxiliary system where the API could use a MQTT broker and subscribe to data from sensors. Finally, when there is somewhat consistent data, it would be nice to actually live up to the name of the API and have some sort of math to actually estimate queuing times for establishments. This opens a possibility for some cool user interface stuff such as animated queues, fullness bars etc.
 
 ---
 
@@ -87,7 +87,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+Maybe the first thing that comes to mind, is to allocate time more consistently. I have a habit of starting projects a tad too late, which mostly results in crunching, which can impact the overall coherency and quality of things. The earlier deadlines went really well, but I started slipping a bit towards the end, but not too much thankfully.
+
+Second thing that I would want to do a bit differently, is to not rely on the course examples as much as in this project. I think it would have been more beneficial to learning if our project didn't happen to share as much similarities as the example project, but I learned a lot nonetheless.
 
 ---
 
@@ -108,7 +110,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+I think that the main difficulty in the project was to write actual production code, where everything is properly commented and documented. It's very easy to dismiss these points when doing a personal project, but crucial if people actually want to use and improve your API. Second difficult (or more accurately a learning step) thing was the REST architecture. It's not that complicated and I understand the main points, but I believe I grasped the core philosophy more firmly during the API's implementation. I think the course material and the exercises helped with this a lot.
+
+Easiest part of the project (and often most helpful) was to make different graphs about the functionality. It was quite straightforward and it helped with the mental image of how the API should be implemented.
 
 ---
 
