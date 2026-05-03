@@ -132,7 +132,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+I think that the course was pretty good. By far this has felt like one of the most intense courses, but it taught a lot. Especially when I had research how to actually deploy your own services from your own server. I found the latter exercises quite hard at first, but they became doable when I grasped the idea what needed to be done. I think it's great that the course material is really thorough, but it's easy to get lost in the long text walls. I liked the concept that there's barely any handholding in this course, it tends to be annoying in some programming courses. The amount of text to write in the reports felt a bit daunting a few times (mostly when it felt like there was a lot of overlapping/duplicate text), but understandable since there's a lot to learn and explain.
 
 ---
 
