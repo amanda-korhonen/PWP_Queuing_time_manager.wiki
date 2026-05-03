@@ -9,7 +9,7 @@
   * [Reflection and feedback. Amanda Korhonen](reflection-and-feedback-1)
   * [Reflection and feedback. Student 2](reflection-and-feedback-2)
   * [Reflection and feedback. Student 3](reflection-and-feedback-3)
-  * [Reflection and feedback. Student 4](reflection-and-feedback-4)
+  * [Reflection and feedback. Eira Paakkunainen](reflection and feedback Eira Paakkunainen)
 * [Extra Work](extra_work)
 * [Project Management and Exercises](project-management-and-exercises)
 
