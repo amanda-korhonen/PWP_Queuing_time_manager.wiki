@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Leon Piikivi
 
 ---
 ## Future Work
@@ -65,9 +65,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+At this point we should still go back and improve upon the safety aspects of our project. As such we did not focus on safety but while doing the client and testing for example user inputs, the safety aspect jumped to the forefront of my mind. While planning and doing the database we were not sure how or where they should be implemented but some minor improvements could be done rather easily, such as adding character and length limitations to the json schemas.  
 
+Since we didn't find the time this time around I would bring the time management aspect more to the forefront and implement the queuing time calculations to make the API more useful in real life scenarios as we imagined them.  
 
-:pencil2: *Write here your text*
+I would also try out different layouts and looks for the client and get some feedback on them and perhaps work on different kinds of clients such as one for a sensor that detects the amount of people going in and out of a place.  
 
 ---
 
@@ -87,7 +89,12 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+I would consider the safety of the API and database right from the start so that it doesn't entirely depend on the client side to do implement safety measures. Back-end safety and front-end safety go hand in hand for best results.  
+
+I would rethink the entire deployment process from scratch and look at different methods of doing it. The one we landed on for this project was difficult to understand and make.  
+
+Otherwise I think our project was good for learning the courses main points and don't think any big changes are necessary. Maybe an idea with more real life applications could have been nice but we created this for learning purposes not to make a marketable product.  
+
 
 ---
 
@@ -108,7 +115,13 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Deployment was very hard and perhaps for me the part that felt most unlike how it would be done in a real project. Working with VMs is always a hassle and I'm still not entirely sure what we were actually doing with half of the steps involved. It wasn't anything I had done before and since it was a complicated and long process with so many steps it wasn't easy to learn. Perhaps there were better ways to handle it but we didn't have time to learn an entire new way from the one we learned from the exercises.  
+
+During ideation we had no real idea on what we were doing so it took some time for us to lock down our idea. Even after I was still a bit unsure what kind of project would be best to create for this course but thankfully the feedback for that provided insight.  
+
+The easiest was perhaps creating the database since there were plenty of instructions available and we were focusing on making a small but usable model. I also enjoyed doing the client since that combined both the creative side and coding side but I would not call it easy.  
+  
+I would also say that our team was very well coordinated and we had an easy time during team meetings and division of labour.  
 
 ---
 
@@ -128,8 +141,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+I think the way IP address were reserved and used during the course should be improved upon or different options to do the deployment highlighted. I don't think I learned how that should actually be done even though it is a very important part of API creation.  
 
+The first two lectures were so full of information I felt I got nothing out of them. They were very overwhelming.  
+
+The feedback sessions were very useful and created incentive to finish the sections on time. The fact that the feedback could be used to improve the project was also very nice. The structure was overall logical altough there were some differences in the workload of the sections.  
+
+Some of the instructions were a bit confusing and sometimes when asking it turned out they could be done completely differently or were not important at all.  
+ 
 ---
 
 # Use of AI
